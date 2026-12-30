@@ -37,7 +37,6 @@ export default defineConfig({
       { icon: 'github', link: 'https://github.com/katsu996/test_VitePress' }
     ],
 
-    i18n: true,
     editLink: {
       pattern: 'https://github.com/katsu996/test_VitePress/edit/main/docs/:path',
       text: 'このページを編集'
